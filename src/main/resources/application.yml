@@ -1,0 +1,14 @@
+spring:
+  application:
+    name: ssc
+  datasource:
+    url: jdbc:postgresql://localhost:5432/ssc
+    username: postgres
+    password: postgres
+  jpa:
+    hibernate:
+      ddl-auto: update
+  jwt:
+    secret: 2f5c6f771c7a4621fa0c2f518b6ef7f0208392b76465e471c65f61e989f5259b
+server:
+  port: 8080
